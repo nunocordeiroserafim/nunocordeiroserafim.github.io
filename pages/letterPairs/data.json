@@ -2840,7 +2840,7 @@
                   {"text":"Krillin","categories":["Dragon Ball"],"inappropriate":false}]},
   "KM":{"words":[ {"text":"Kāma","categories":["Naruto"],"inappropriate":false},
                   {"text":"kamehameha","categories":["Dragon Ball"],"inappropriate":false},
-                  {"text":"Kami","categories":["Dragon Ball"],"inappropriate":false},
+                  {"text":"Kami (Dragon Ball)","categories":["Dragon Ball"],"inappropriate":false},
                   {"text":"Kamui (Naruto)","categories":["Naruto"],"inappropriate":false},
                   {"text":"Kevin McCallister","categories":["Home Alone"],"inappropriate":false},
                   {"text":"kid Minato","categories":["Naruto", "Trigger Words"],"inappropriate":false},
