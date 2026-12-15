@@ -2696,6 +2696,7 @@
                   {"text":"jeans","categories":["Clothing"],"inappropriate":false},
                   {"text":"Jessie (Team Rocket)","categories":["Games", "Pokémon"],"inappropriate":false},
                   {"text":"Jesus (Walking Dead)","categories":["Walking Dead"],"inappropriate":false},
+                  {"text":"jet ski","categories":[],"inappropriate":false},
                   {"text":"Jigsaw (Saw)","categories":["Generic Characters"],"inappropriate":false},
                   {"text":"João Santiago (Bem-Vindos a Beirais)","categories":["Bem-Vindos a Beirais"],"inappropriate":false},
                   {"text":"John Silver (Treasure Planet cyborg)","categories":["Treasure Planet"],"inappropriate":false},
