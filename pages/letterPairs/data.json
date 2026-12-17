@@ -2755,6 +2755,7 @@
                   {"text":"Krabby","categories":["Games", "Pokémon"],"inappropriate":false},
                   {"text":"Kuby (Breaking Bad)","categories":["Breaking Bad"],"inappropriate":false}]},
   "KC":{"words":[ {"text":"ketchup","categories":["Consumables"],"inappropriate":false},
+                  {"text":"Kaitlan Collins","categories":["Public Figures"],"inappropriate":false},
                   {"text":"key chain","categories":[],"inappropriate":false},
                   {"text":"kid Chōji","categories":["Naruto", "Trigger Words"],"inappropriate":false},
                   {"text":"Killer Croc","categories":["DC"],"inappropriate":false},
