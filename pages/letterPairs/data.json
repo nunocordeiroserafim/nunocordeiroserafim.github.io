@@ -4115,6 +4115,7 @@
                   {"text":"purple gonggi","categories":["Games", "Trigger Words"],"inappropriate":false}]},
   "PH":{"words":[ {"text":"paper hat","categories":["Trigger Words"],"inappropriate":false},
                   {"text":"peach","categories":["Consumables"],"inappropriate":false},
+                  {"text":"Pete Hegseth","categories":["Politicians", "Public Figures"],"inappropriate":false},
                   {"text":"pH strip","categories":["Tech/IT"],"inappropriate":false},
                   {"text":"pink hat","categories":["Clothing", "Trigger Words"],"inappropriate":false},
                   {"text":"pink highlighter","categories":["Trigger Words"],"inappropriate":false},
