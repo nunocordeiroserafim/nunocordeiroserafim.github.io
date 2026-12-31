@@ -5682,6 +5682,7 @@
                   {"text":"uranium","categories":["Materials"],"inappropriate":false}]},
   "UV":{"words":[{"text":"UV light","categories":[],"inappropriate":false}]},
   "UW":{"words":[ {"text":"Ultimate Wasp","categories":["Marvel", "Trigger Words"],"inappropriate":false},
+                  {"text":"Ultimate Wolverine","categories":["Marvel", "Trigger Words"],"inappropriate":false},
                   {"text":"uwu emoticon","categories":[],"inappropriate":false}]},
   "UX":{"words":[{"text":"Uxie","categories":["Games", "Pokémon"],"inappropriate":false}]},
   "UY":{"words":[{"text":"Uruguay flag","categories":["Flags"],"inappropriate":false}]},
